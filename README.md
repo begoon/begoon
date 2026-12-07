@@ -52,6 +52,7 @@ Compilers, interpreters and assemblers, all written from scratch and runnable in
 - [trac](https://github.com/begoon/trac) - TRAC 64 interpreter (`npx trac64i`, [online](https://begoon.github.io/trac/))
 - [peg](https://github.com/begoon/tmpz/tree/main/peg) - PEG parser generator in Python: ordered choice, predicates, character classes, AST construction
 - [nor](https://github.com/begoon/nor) - one-instruction CPU (OISC) based on NOR: DSL, compiler and executor
+- [format-scanner](https://github.com/begoon/format-scanner) - format scanner from 70th ([online](https://demin.ws/format-scanner/))
 - [rapira](https://github.com/begoon/rapira) - Rapira ([Рапира](https://github.com/begoon/rapira/blob/main/RAPIRA.md)) interpreter, see Highlights
 
 ## Emulation and reverse engineering
