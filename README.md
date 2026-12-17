@@ -4,7 +4,7 @@
 
 I design and build distributed systems and cloud infrastructure, currently at [iProov](https://www.iproov.com) (biometric identity verification). 20+ years of engineering across backend, platform, embedded and low-level work.
 
-Away from work I write compilers, emulators and solvers, mostly for retro 8-bit machines and classic algorithms. Things that are slightly closer to the metal, and occasionally problems that probably did not need solving.
+Away from work I write compilers, emulators and solvers, often for retro 8-bit machines and classic algorithms. Things that are slightly closer to the metal, and occasionally problems that probably did not need solving.
 
 ## What I do professionally
 
