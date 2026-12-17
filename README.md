@@ -29,9 +29,9 @@ Away from work I write compilers, emulators and solvers, mostly for Soviet-era 8
 
 ## Highlights
 
-- [i8080-core](https://github.com/begoon/i8080-core) (★83) - Cycle-accurate Intel 8080 (KR580VM80A) core in C, verified against the 8080/8085 CPU exercisers; the basis of several emulators
-- [rapira](https://github.com/begoon/rapira) (★57) - Full interpreter for the Soviet educational language Rapira in TypeScript, with an [online playground](https://begoon.github.io/rapira) and `npx rapira`
-- [rk86-js](https://github.com/begoon/rk86-js) (★28) - Радио-86РК emulator with built-in debugger, assembler, C and PL/M compilers, shipped as a web component on [rk86.ru](https://rk86.ru) and in the terminal via `npx rk86`
+- [i8080-core](https://github.com/begoon/i8080-core) (★84) - Cycle-accurate Intel 8080 (KR580VM80A) core in C, verified against the 8080/8085 CPU exercisers; the basis of several emulators
+- [rapira](https://github.com/begoon/rapira) (★59) - Full interpreter for the Soviet educational language Rapira in TypeScript, with an [online playground](https://begoon.github.io/rapira) and `npx rapira`
+- [rk86-js](https://github.com/begoon/rk86-js) (★29) - Радио-86РК emulator with built-in debugger, assembler, C and PL/M compilers, shipped as a web component on [rk86.ru](https://rk86.ru) and in the terminal via `npx rk86`
 - [dissertation](https://github.com/begoon/dissertation) - Combined Method for Integer Linear Programming: a four-stage MILP solver (LP relaxation, vector-lattice search, filter row, bounded final search), with implementation, analysis and benchmarks
 - [gomoku](https://github.com/begoon/gomoku-zig) - Gomoku AI in Zig/WASM: Minimax with alpha-beta pruning, local move pre-sorting and quiescence deepening to mitigate the horizon problem ([play](https://demin.ws/gomoku-zig/))
 - [go-tcpspy](https://github.com/begoon/go-tcpspy) (★53) - TCP/IP proxy and traffic spy in Go, with [Python](https://github.com/begoon/py-tcpspy) and [Erlang](https://github.com/begoon/erl-tcpspy) ports
@@ -60,7 +60,7 @@ Compilers, interpreters and assemblers, all written from scratch and runnable in
 
 - [intel8080.com](https://github.com/begoon/intel8080.com) - interactive Intel 8080 and КР580 instruction reference ([online](https://intel8080.com))
 - [rk86-js](https://github.com/begoon/rk86-js) - Радио-86РК emulator, see Highlights; also available as a [web component](https://rk86.ru/web)
-- [i8080-js](https://github.com/begoon/i8080-js) - Intel 8080 core in JavaScript (★48)
+- [i8080-js](https://github.com/begoon/i8080-js) - Intel 8080 core in JavaScript (★49)
 - [rk86-tape](https://github.com/begoon/rk86-tape) - WAV tape decoder for Радио-86РК, with a [signal visualiser](https://demin.ws/rk86-tape/) and a [write-up of the encoding](https://github.com/begoon/rk86-tape/blob/main/README-EN.md)
 - [rk86-monitor](https://github.com/begoon/rk86-monitor) - annotated disassembly of the original 2 KB ROM monitor
 - [rk86-reverse](https://github.com/begoon/rk86-reverse) - Claude Code skills for disassembling and reverse-engineering Intel 8080 programs
@@ -83,7 +83,7 @@ Compilers, interpreters and assemblers, all written from scratch and runnable in
 - [dissertation](https://github.com/begoon/dissertation) - Combined Method for ILP, see Highlights
 - [svg-draw](https://github.com/begoon/svg-draw) - web playground for a JavaScript DSL that draws scientific illustrations ([online](https://begoon.github.io/svg-draw))
 - [gomoku](https://github.com/begoon/gomoku-zig) - Gomoku AI agent, see Highlights
-- [sokoban-solver](https://github.com/begoon/zig-sokoban-solver) - Sokoban solver in Zig and WASM ([online](https://demin.ws/zig-sokoban-solver/)), plus [60 Sokoban maps](https://github.com/begoon/sokoban-maps) (★49)
+- [sokoban-solver](https://github.com/begoon/zig-sokoban-solver) - Sokoban solver in Zig and WASM ([online](https://demin.ws/zig-sokoban-solver/)), plus [60 Sokoban maps](https://github.com/begoon/sokoban-maps) (★50)
 - [mastermind](https://github.com/begoon/mastermind/tree/main/knuth) - Mastermind solver using Knuth's five-guess algorithm, implemented in Python, V and Zig
 - [mastermind-web](https://github.com/begoon/mastermind) - browser game where the computer guesses your code and detects inconsistent answers ([play](https://demin.ws/mastermind/))
 - [vigenere](https://github.com/begoon/vigenere) - Vigenère cipher breaker, the etude from Wetherell's "Etudes for Programmers" (Zig, V, Go, WASM, Web) ([online](https://demin.ws/vigenere))
@@ -108,7 +108,7 @@ Compilers, interpreters and assemblers, all written from scratch and runnable in
 
 ## Frameworks
 
-- [go-svelte](https://github.com/begoon/go-svelte) - Svelte + Go hybrid SPA/MPA application (★32)
+- [go-svelte](https://github.com/begoon/go-svelte) - Svelte + Go hybrid SPA/MPA application (★33)
 
 ## AI agents
 
