@@ -15,7 +15,7 @@ Away from work I write compilers, emulators and solvers, mostly for retro 8-bit 
 - **Writing and teaching.** Author of the blog [Programming DIY](https://demin.ws/english/) since 2009, and of articles for [PragPub](https://pragprog.com/magazines/) on iOS development, Go concurrency and CPU design.
 - **PhD in Computer Science** from Moscow Aviation Institute. The thesis, the [Combined Method for integer linear programming](https://github.com/begoon/dissertation), is published with its implementation and benchmarks.
 
-**Languages and stack:** Go, Python, TypeScript/JavaScript, C, Zig, Assembly (Intel 8080/Z80), Svelte, WASM, GCP, AWS, Kubernetes, Terraform, Docker, GitHub Actions.
+**Languages and stack:** Go, Python, TypeScript/JavaScript, C, Zig, Assembly (Intel, ARM, Z80, 6502), Svelte, WASM, GCP, AWS, Kubernetes, Terraform, Docker.
 
 ## Where I've worked
 
