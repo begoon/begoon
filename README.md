@@ -155,4 +155,4 @@ Browser remakes of classic and Soviet-era games, playable online.
 
 ## Writing
 
-I have been writing the blog "Программирование - это просто!" (Programming DIY) at [demin.ws](https://demin.ws) since 2009, mostly about low-level programming, emulation and algorithms.
+I have been writing the blog "Programming DIY" at [demin.ws](https://demin.ws) since 2009, mostly about low-level programming, emulation and algorithms.
