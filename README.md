@@ -73,6 +73,7 @@ Compilers, interpreters and assemblers, all written from scratch and runnable in
   [ПВО](https://github.com/begoon/pvo),
   [Клад](https://github.com/begoon/klad),
   [SPACE](https://github.com/begoon/space)
+- Byte-exact annotated disassembly of Радио-86РК [BASIC Micron](https://github.com/begoon/rk86-basic-micron) from "Радио" magazine
 
 ## Hardware
 
