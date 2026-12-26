@@ -71,7 +71,7 @@ Compilers, interpreters and assemblers, all written from scratch and runnable in
   [Алмаз](https://github.com/begoon/aliaz1),
   [ПВО](https://github.com/begoon/pvo),
   [Клад](https://github.com/begoon/klad),
-  [SPACE](https://github.com/begoon/space) - annotated disassemblies and remakes of 1980s Радио-86РК games
+  [SPACE](https://github.com/begoon/space) - annotated disassemblies and remakes of Радио-86РК games
 - [BASIC Micron](https://github.com/begoon/rk86-basic-micron), [Music System](https://github.com/begoon/rk86-pms), [Pascal](https://github.com/begoon/rk86-pascal), [C](https://github.com/begoon/rk86-c) - annotated disassemblies of Радио-86РК programming languages
 
 ## Hardware
