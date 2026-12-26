@@ -65,7 +65,7 @@ Compilers, interpreters and assemblers, all written from scratch and runnable in
 - [rk86-tape](https://github.com/begoon/rk86-tape) - WAV tape decoder for Радио-86РК, with a [signal visualiser](https://demin.ws/rk86-tape/) and a [write-up of the encoding](https://github.com/begoon/rk86-tape/blob/main/README-EN.md)
 - [rk86-monitor](https://github.com/begoon/rk86-monitor) - annotated disassembly of the original 2 KB ROM monitor
 - [rk86-reverse](https://github.com/begoon/rk86-reverse) - Claude Code skills for disassembling and reverse-engineering Intel 8080 programs
-- Byte-exact annotated disassemblies and remakes of 1980s Радио-86РК games:
+- Annotated disassemblies and remakes of 1980s Радио-86РК games:
   [Volcano](https://github.com/begoon/volcano),
   [Лестница](https://github.com/begoon/lestnica),
   [Диверсант](https://github.com/begoon/diverse),
@@ -73,7 +73,7 @@ Compilers, interpreters and assemblers, all written from scratch and runnable in
   [ПВО](https://github.com/begoon/pvo),
   [Клад](https://github.com/begoon/klad),
   [SPACE](https://github.com/begoon/space)
-- Byte-exact annotated disassemblies of Радио-86РК programming languages: [BASIC Micron](https://github.com/begoon/rk86-basic-micron), [Music System](https://github.com/begoon/rk86-pms), [Pascal](https://github.com/begoon/rk86-pascal) and [Saratov C](https://github.com/begoon/rk86-c) compilers
+- Annotated disassemblies of Радио-86РК programming languages: [BASIC Micron](https://github.com/begoon/rk86-basic-micron), [Music System](https://github.com/begoon/rk86-pms), [Pascal](https://github.com/begoon/rk86-pascal) and [Saratov C](https://github.com/begoon/rk86-c) compilers
 
 ## Hardware
 
