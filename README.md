@@ -73,7 +73,7 @@ Compilers, interpreters and assemblers, all written from scratch and runnable in
   [ПВО](https://github.com/begoon/pvo),
   [Клад](https://github.com/begoon/klad),
   [SPACE](https://github.com/begoon/space) - annotated disassemblies and remakes of Радио-86РК games
-- [BASIC Micron](https://github.com/begoon/rk86-basic-micron), [Music System](https://github.com/begoon/rk86-pms), [Pascal](https://github.com/begoon/rk86-pascal), [C](https://github.com/begoon/rk86-c) - annotated disassemblies of Радио-86РК programming languages
+- Micron [BASIC](https://github.com/begoon/rk86-basic-micron), [assembler](https://github.com/begoon/rk86-asm-micron) and [disassembler](https://github.com/begoon/rk86-disasm-micron), [debugger](https://github.com/begoon/rk86-debug), [Pascal](https://github.com/begoon/rk86-pascal), [C](https://github.com/begoon/rk86-c), [Music System](https://github.com/begoon/rk86-pms) - annotated disassemblies of Радио-86РК native software
 
 ## Hardware
 
