@@ -143,6 +143,8 @@ Compilers, interpreters and assemblers, all written from scratch and runnable in
 
 Browser remakes of classic and Soviet-era games, playable online.
 
+- Intel 8080 (Радио-86РК) Apple 2 game ports: [Bolo](https://rk86.ru/?run=bolo.rk), [Way In Hell](https://rk86.ru/?run=wayinhell.rk)
+- [Полночь](https://rk86.ru/?run=polnoch.rk) - original cinematic platformer for the Радио-86РК (Intel 8080)
 - [volcano](https://github.com/begoon/volcano) - JavaScript remake of Volcano (Вулкан) from the Радио-86РК ([play](https://demin.ws/volcano/html))
 - [paratrooper](https://github.com/begoon/paratrooper) - the 1982 arcade classic ([play](https://begoon.github.io/paratrooper))
 - [fighter](https://github.com/begoon/fighter) - Fighter from the Агат-7 ([play](https://begoon.github.io/fighter))
