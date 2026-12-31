@@ -31,7 +31,7 @@ Away from work I write compilers, emulators and solvers, often for retro 8-bit m
 ## Highlights
 
 - [i8080-core](https://github.com/begoon/i8080-core) (★84) - Cycle-accurate Intel 8080 (KR580VM80A) core in C, verified against the 8080/8085 CPU exercisers; the basis of several emulators
-- [rapira](https://github.com/begoon/rapira) (★59) - Full interpreter for the Soviet educational language Rapira in TypeScript, with an [online playground](https://begoon.github.io/rapira) and `npx rapira`
+- [rapira](https://github.com/begoon/rapira) (★59) - Full interpreter for the Soviet educational language Rapira in TypeScript, with an [online playground](https://rapira-lang.org) and `npx rapira`
 - [rk86-js](https://github.com/begoon/rk86-js) (★29) - Радио-86РК emulator with built-in debugger, assembler, C and PL/M compilers, shipped as a web component on [rk86.ru](https://rk86.ru) and in the terminal via `npx rk86`
 - [dissertation](https://github.com/begoon/dissertation) - Combined Method for Integer Linear Programming: a four-stage MILP solver (LP relaxation, vector-lattice search, filter row, bounded final search), with implementation, analysis and benchmarks
 - [gomoku](https://github.com/begoon/gomoku-zig) - Gomoku AI in Zig/WASM: Minimax with alpha-beta pruning, local move pre-sorting and quiescence deepening to mitigate the horizon problem ([play](https://demin.ws/gomoku-zig/))
